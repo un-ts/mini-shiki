@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.6.1 (2026-12-08)
+
+- Update to Shiki [v4.6.1](https://github.com/shikijs/shiki/releases/tag/v4.6.1)
+
 ## v4.6.0 (2026-11-16)
 
 - Update to Shiki [v4.6.0](https://github.com/shikijs/shiki/releases/tag/v4.6.0)
