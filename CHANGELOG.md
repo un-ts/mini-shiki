@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.8.2 (2026-12-24)
+
+- Update to Shiki [v4.8.2](https://github.com/shikijs/shiki/releases/tag/v4.8.2)
+
 ## v4.7.0 (2026-12-22)
 
 - Update to Shiki [v4.7.0](https://github.com/shikijs/shiki/releases/tag/v4.7.0)
